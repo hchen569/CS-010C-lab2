@@ -192,4 +192,16 @@ void Playlist::OutputSongsByArtist(string name) {
         }
     }
 }
-
+void Playlist::OutputTotalTime() {
+    if (head == nullptr) {
+        cout << "Total time: 0 seconds" << endl;
+        return;
+    }
+    PlaylistNode* current = head;
+    int total_time = 0;
+    while (current != nullptr) {
+        total_time += current->GetSongLength();
+        current = current->GetNext();
+    }
+    cout << "Total time: " << total_time << " seconds" << endl;
+}

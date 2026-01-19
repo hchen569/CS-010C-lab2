@@ -1,6 +1,7 @@
 #ifndef PLAYLIST_H
 #define PLAYLIST_H
 #include <string>
+#include <iostream>
 using std::cout;
 using std::cin;
 using std::endl;
@@ -43,6 +44,7 @@ class Playlist {
         void OutputFullPlaylist();
         void ChangePosition(int, int);
         void OutputSongsByArtist(string);
+        void OutputTotalTime();
 
 };
 #endif
