@@ -17,7 +17,7 @@ class PlaylistNode {
     public:
         //member functions
         PlaylistNode();
-        PlaylistNode(string, string, string, int, PlaylistNode*);
+        PlaylistNode(string, string, string, int, PlaylistNode* = nullptr);
         void InsertAfter(PlaylistNode*);
         void SetNext(PlaylistNode*);
         string GetID();
